@@ -3,7 +3,7 @@ Typography is a key component of most e-books, unless you plan on creating an e-
 ## Custom Fonts
 Both ePub (2.0.1 and 3.1) and Kindle support font embedding using .ttf or .otf font files. There are three considerations to keep in mind when using your own choice of font.
 
-### 1. Ensure the font(s) is/are appropriate for the e-book and not to difficult to read.
+### 1. Ensure the font(s) is/are appropriate for the e-book and not too difficult to read.
 
 Decide whether your e-book will have custom fonts for the titles, headings or body-text and choose appropriately. Keep in mind that many users will adjust the font size, line spacing and colouration while reading and plan for most reading scenarios. A good e-book is adaptable!
 
