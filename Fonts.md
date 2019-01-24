@@ -3,16 +3,32 @@ Typography is key component of most e-books, unless you plan on creating an e-bo
 ## Custom Fonts
 Both ePub (2.0.1 and 3.1) and Kindle support font embedding using .ttf or .otf font files. There are three considerations to keep in mind when using your own choice of font.
 
-1. Ensure the font(s) is/are appropriate for the e-book and not to difficult to read.
+### 1. Ensure the font(s) is/are appropriate for the e-book and not to difficult to read.
 
 Decide whether your e-book will have custom fonts for the titles, headings or body-text and choose appropriately. Keep in mind that many users will adjust the font size, line spacing and colouration while reading and plan for most reading scenarios. A good e-book is adaptable!
 
-2. Verify which e-book readers allow custom fonts.
+### 2. Verify which e-book readers allow custom fonts.
 
 Some e-readers reject custom fonts either partially (such as for body text) or fully. Keep this in mind and ensure you don't entirely rely on custom typography for your e-book.
 
-3. Ensure that you are licensed to embed the font(s) into the e-book. 
+### 3. Ensure that you are licensed to embed the font(s) into the e-book. 
 
 Keep in mind that often licensing for e-book embedding is separate from the license to use the font in desktop applications and web development. Read the EULA and if necessary purchase the appropriate license, don't assume that you are covered. [Fontspring](https://www.fontspring.com/) sells fonts and clearly outlines how they can be used with many fonts covered for e-book embedding without additional licensing.
 
-Alternatively some free fonts, particularly those under the [SIL Open Font License (SIL OFL)](https://opensource.org/licenses/OFL-1.1) can be embedded into any e-book (or software in general) without consequence.
+Alternatively some free fonts, particularly those under the [SIL Open Font License (SIL OFL)](https://opensource.org/licenses/OFL-1.1) can be embedded into any e-book (or software in general) without consequence. Websites such as [Google Fonts](https://fonts.google.com) and [Font Squirrel](https://www.fontsquirrel.com/) offer free fonts, many of which can be embedded into e-books.
+
+### Embedding custom fonts using `ebookbuild`
+
+Custom fonts can be embedded with `ebookbuild` within the CSS, using the standard [`@font-face`](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face) declaration which should be familar to most web developers. As of version 0.811 of `ebookbuild` there is support for potentially any number of custom font files. They are stored in the `fonts` directory by default though this can be changed in the `metadata.json`.
+
+As an e-book developer it is up to you whether one or many custom fonts are used in your e-book project. For instance in the [*The Fall of Western Man*](https://github.com/inferno986return/the-fall-of-western-man) project I used [League Gothic Condensed](https://www.fontsquirrel.com/fonts/league-gothic) for the headings to keep the e-book in-line with the original PDF. I used the following declaration at the top of the [`zstylesheet.css`](https://github.com/inferno986return/the-fall-of-western-man/blob/master/e-book/OEBPS/styles/zstylesheet.css):
+
+`@font-face { font-family: "league_gothic"; font-style: normal; font-weight: normal; src: url("../fonts/leaguegothic-condensedregular.otf"); }`
+
+After the custom font has been declared, I then declared its usage for headings, along with a generic sans-serif fallback. An issue I encountered with League Gothic Condensed is that because it is condensed, when it is unavailable on an e-reader the headings look huge, hence the comment:
+
+`h1.heading { font-size: 2.4em; /*Originally 3em, but reduced to make e-book look better when League Gothic is unavailable.*/ font-family: "league_gothic", sans-serif; font-weight: normal; text-align: center; color: #000; margin-top: 0em; margin-bottom: 0em; }`
+
+
+
+
