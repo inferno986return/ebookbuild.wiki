@@ -13,6 +13,6 @@ Some e-readers reject custom fonts either partially (such as for body text) or f
 
 3. Ensure that you are licensed to embed the font(s) into the e-book. 
 
-Keep in mind that often licensing for e-book embedding is separate from the license to use the font in desktop applications and web development. Read the EULA and if necessary purchase the appropriate license, don't assume that you are covered. [Fontspring]() sells fonts and clearly outlines how they can be used with many fonts covered for e-book embedding without additional licensing.
+Keep in mind that often licensing for e-book embedding is separate from the license to use the font in desktop applications and web development. Read the EULA and if necessary purchase the appropriate license, don't assume that you are covered. [Fontspring](https://www.fontspring.com/) sells fonts and clearly outlines how they can be used with many fonts covered for e-book embedding without additional licensing.
 
-Alternatively some free fonts, particularly those under the SIL Open Font License (SIL OFL) can be embedded into any e-book (or software in general) without consequence.
+Alternatively some free fonts, particularly those under the [SIL Open Font License (SIL OFL)](https://opensource.org/licenses/OFL-1.1) can be embedded into any e-book (or software in general) without consequence.
