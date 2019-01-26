@@ -2,7 +2,7 @@ Typography is a key component of most e-books, unless you plan on creating an e-
 
 ## Standard fonts
 
-For most e-books, there are 3 types of font that can be used with the `font-family` declaration within the CSS.
+For most e-books, there are 3 types of font that can be used with the [`font-family`](https://developer.mozilla.org/en-US/docs/Web/CSS/font-family) declaration within the CSS.
 
 * [`serif`](https://en.wikipedia.org/wiki/Serif) – Serif fonts have small lines attached to the end of each letter and number. These fonts are usually used for body-text, headings and titles as they are considered easier to read. 
 * [`sans-serif`](https://en.wikipedia.org/wiki/Sans-serif) – Sans-serif fonts have no serifs. These are usually used for headings and titles, though in more technical books such as textbooks they may also be used for body text.
