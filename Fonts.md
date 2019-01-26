@@ -44,7 +44,7 @@ After the custom font has been declared, I then declared its usage for headings,
 `margin-bottom: 0em;`<br/>
 `}`
 
-For some e-book projects entire font families can be declared and used. For example, I have used [IBM Plex](https://www.github.com/IBM/plex) for a study guide project I have been working on. I chose IBM Plex Sans, Serif and Mono for different parts of the guide with the Regular, Bold, Italic and Bold Italic weights. This is the CSS declaration I used:
+For some e-book projects entire font families can be declared and used. For example, I have used [IBM Plex](https://www.github.com/IBM/plex) for a study guide project I have been working on. I chose IBM Plex Sans, Serif and Mono for different parts of the guide with the Regular, **Bold**, *Italic* and ***Bold Italic*** weights. This is the CSS declaration I used:
 
 `@font-face`<br/>
 `{`<br/>
