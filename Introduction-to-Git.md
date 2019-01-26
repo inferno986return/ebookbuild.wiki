@@ -8,7 +8,7 @@ Using Git at first may seem intimidating as there are lot of jargon words to lea
 
 ## Git clients
 
-To get started I recommend using a Git client. There are a lot of Git clients, and official Git website keeps a [list of them](https://git-scm.com/downloads).
+To get started I recommend using a Git client. There are a lot of Git clients, and official Git website keeps a [list of them](https://git-scm.com/downloads). Alternatively many Git users like to interact with Git exclusively through the command-line.
 
 My personal choice of client is [GitHub Desktop](https://desktop.github.com/). GitHub Desktop is free and open-source with ports for Windows and macOS (and also albeit [unofficially Debian, Fedora and AppImage](https://github.com/shiftkey/desktop/releases)). As its name heavily implies the client is owned by GitHub (now Microsoft) and connects with GitHub seamlessly, however it also supports connecting to other Git hosting services such as GitLab and Bitbucket along with self-hosted Git servers.
 
