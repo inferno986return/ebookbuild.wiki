@@ -66,7 +66,7 @@ For some e-book projects entire font families can be declared and used. For exam
 `font-family: "IBM-Plex-Sans";`<br/>
 `font-style: normal;`<br/>
 `font-weight: bold;`<br/>
-`src: url("../fonts/IBMPlexSans-Bold.otf");<br/>
+`src: url("../fonts/IBMPlexSans-Bold.otf");`<br/>
 `}`<br/>
 
 `@font-face`<br/>
