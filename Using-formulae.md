@@ -5,7 +5,8 @@ Formulae can range in complexity from taking up one-line with just letters and a
 Simple formulae such as Isaac Newton’s Second Law of Motion: *F = ma*, Albert Einstein’s Mass-energy equivalence: *e = mc<sup>2</sup>*, Pythagoras’ theorem: *a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup>* and even the Haber process: *N<sub>2</sub> + 3H<sub>2</sub> ⇌ NH<sub>3</sub>* require little effort to represent using standard text formatting, but what about something more complicated such as the quadratic formula or the Shannon-Hartley theorem?
 
 In the case of the quadratic formula and other formulae that cannot be represented in a single-line or rely on mathematical symbols that most typefaces do not represent, there are two possible solutions for implementation.
-Typesetting formulae as images
+
+## Typesetting formulae as images
 
 Choosing to present formulae as images is a reliable way of typesetting them in almost any format including ePub as most readers will at least render images consistently. Programs such as LibreOffice Math provide a means to easily construct the formula, from there one can take a screenshot using the built-in screenshot tool or a 3rd party utility such as Greenshot (at the time of writing LibreOffice Math has no image export) and the scale and resize it using image manipulation tools or leave as is.
 
@@ -13,7 +14,7 @@ Choosing to present formulae as images is a reliable way of typesetting them in 
 
 Infact, prior to making this document I typeset the Shannon-Harley theorm formula in this very same way and I am pleased with the end result. Additionally you can save formulae created in LibreOffice Math as .odf files that can modified later.
 
-## Shannon-Hartley theorem
+### Shannon-Hartley theorem
 
 The only downside to using LibreOffice Math is you are stuck with Liberation Serif as the only font choice. But the image looks more presentable than C = B log2(1 + S/N).
 
