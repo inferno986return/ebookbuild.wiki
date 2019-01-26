@@ -141,3 +141,6 @@ For some e-book projects entire font families can be declared and used. For exam
   `font-weight: bold;`<br/>
   `src: url("../fonts/IBMPlexMono-BoldItalic.otf");`<br/>
 `}`<br/>
+
+## Further reading
+* [Wikipedia page on web typography](https://en.wikipedia.org/wiki/Web_typography)
