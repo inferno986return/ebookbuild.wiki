@@ -16,7 +16,7 @@ Infact, prior to making this document I typeset the Shannon-Harley theorm formul
 
 ### Shannon-Hartley theorem
 
-The only downside to using LibreOffice Math is you are stuck with Liberation Serif as the only font choice. But the image looks more presentable than C = B log2(1 + S/N).
+The only downside to using LibreOffice Math is you are stuck with Liberation Serif as the only font choice. But the image looks more presentable than *C = B log2(1 + S/N)*.
 
 ## Typesetting formulae with MathML (ePub 3.0+ only)
 
