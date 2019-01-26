@@ -8,11 +8,11 @@ Using Git at first may seem intimidating as there are lot of jargon words to lea
 
 ## Git clients
 
-To get started I recommend using a Git client. There are a lot of Git clients, and official Git website keeps a list of them.
+To get started I recommend using a Git client. There are a lot of Git clients, and official Git website keeps a [list of them](https://git-scm.com/downloads).
 
-My personal choice of client is GitHub Desktop. GitHub Desktop is free and open-source with ports for Windows and macOS (and also albeit unofficially Debian, Fedora and AppImage). As its name heavily implies the client is owned by GitHub (now Microsoft) and connects with GitHub seamlessly, however it also supports connecting to other Git hosting services such as GitLab and Bitbucket along with self-hosted Git servers.
+My personal choice of client is [GitHub Desktop](https://desktop.github.com/). GitHub Desktop is free and open-source with ports for Windows and macOS (and also albeit [unofficially Debian, Fedora and AppImage](https://github.com/shiftkey/desktop/releases)). As its name heavily implies the client is owned by GitHub (now Microsoft) and connects with GitHub seamlessly, however it also supports connecting to other Git hosting services such as GitLab and Bitbucket along with self-hosted Git servers.
 
-GitKraken is also a superb client with a beautiful user interface and has official builds for Windows, macOS and Ubuntu. However for commercial use users must pay $50 per year.
+[GitKraken](https://www.gitkraken.com/) is also a superb client with a beautiful user interface and has official builds for Windows, macOS and Ubuntu. However for commercial use users must pay $50 per year.
 
 ## Using Git 101
 
@@ -44,8 +44,8 @@ If the repository is already on GitHub, you can make a local copy of that reposi
 If the repository is already on GitLab it requires more involvement to make a copy on the development machine’s hard drive:
 
 1. Login to GitLab.com in your preferred web browser, then select your preferred repository and copy the HTTPS link under the repository's name and description.
-2. Create a SSH key to authenticate GitLab with GitHub desktop. This is done by opening up the Git Bash (Windows/macOS/GNU-Linux) or Terminal (macOS/GNU-Linux) then running this command (replace the e-mail in double-quotes with the GitLab account e-mail address): `ssh-keygen -t rsa -C "your.email@example.com" -b 4096` then save the public-private key as a .pub file.
-3. Authenticate the generated key by going to GitLab.com in your preferred browser and to your account’s settings and select “SSH Keys”. Add a new key by copying and pasting the public key half from the generated .pub file which begins with “ssh-rsa” into the text field then give it a name.
+2. [Create a SSH key](https://docs.gitlab.com/ee/ssh/) to authenticate GitLab with GitHub desktop. This is done by opening up the Git Bash (Windows/macOS/GNU-Linux) or Terminal (macOS/GNU-Linux) then running this command (replace the e-mail in double-quotes with the GitLab account e-mail address): `ssh-keygen -t rsa -C "your.email@example.com" -b 4096` then save the public-private key as a .pub file.
+3. Authenticate the generated key by going to GitLab.com in your preferred browser and to your account’s settings and select “[SSH Keys](https://gitlab.com/profile/keys)”. Add a new key by copying and pasting the public key half from the generated .pub file which begins with “ssh-rsa” into the text field then give it a name.
 4. Go to File → Clone repository… (Ctrl-Shift-O).
 5. Select the “URL” tab and paste the HTTPS link from earlier. Login to GitLab and then choose which repository to clone and where on the development machine’s hard drive to clone it to (the default is Documents/GitHub, but I rename it to Documents/GitLab).
 
