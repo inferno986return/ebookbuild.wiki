@@ -164,5 +164,16 @@ For some e-book projects entire font families can be declared and used. For exam
   `src: url("../fonts/IBMPlexMono-BoldItalic.otf");`<br/>
 `}`<br/>
 
+## Right-to-Left writing systems
+
+Some writing systems such as Arabic, Hebrew, Persian and Urdu are written from [right-to-left](https://en.wikipedia.org/wiki/Right-to-left). Using the `direction: rtl;` declaration will force most e-book readers to ensure that text is right-aligned. At the bottom of the `zstylesheet.css` on most of my e-books I have included a right-to-left declaration.
+
+`p.rtl, .rtl`<br/>
+`{`<br/>
+	`direction: rtl;`<br/>
+`}`<br/>
+
+Some e-readers do not support right-to-left languages. Keep this in mind when developing for markets that use right-to-left written languages.
+
 ## Further reading
 * [Wikipedia page on web typography](https://en.wikipedia.org/wiki/Web_typography)
