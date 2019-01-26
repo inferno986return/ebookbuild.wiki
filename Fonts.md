@@ -23,12 +23,120 @@ Custom fonts can be embedded with `ebookbuild` within the CSS, using the standar
 
 As an e-book developer it is up to you whether one or many custom fonts are used in your e-book project. For instance in the [*The Fall of Western Man*](https://github.com/inferno986return/the-fall-of-western-man) project I used [League Gothic Condensed](https://www.fontsquirrel.com/fonts/league-gothic) for the headings to keep the e-book in-line with the original PDF. I used the following declaration at the top of the [`zstylesheet.css`](https://github.com/inferno986return/the-fall-of-western-man/blob/master/e-book/OEBPS/styles/zstylesheet.css):
 
-`@font-face { font-family: "league_gothic"; font-style: normal; font-weight: normal; src: url("../fonts/leaguegothic-condensedregular.otf"); }`
+`@font-face`<br/>
+  `{`<br/>
+     `font-family: "league_gothic";`<br/> 
+     `font-style: normal;`<br/>
+     `font-weight: normal;`<br/> 
+     `src: url("../fonts/leaguegothic-condensedregular.otf");`<br/>
+  `}`
 
 After the custom font has been declared, I then declared its usage for headings, along with a generic sans-serif fallback. An issue I encountered with League Gothic Condensed is that because it is condensed, when it is unavailable on an e-reader the headings look huge, hence the comment:
 
-`h1.heading { font-size: 2.4em; /*Originally 3em, but reduced to make e-book look better when League Gothic is unavailable.*/ font-family: "league_gothic", sans-serif; font-weight: normal; text-align: center; color: #000; margin-top: 0em; margin-bottom: 0em; }`
+`h1.heading`<br/>
+`{`<br/>
+`font-size: 2.4em; /*Originally 3em, but reduced to make e-book look better when League Gothic is unavailable.*/`<br/>
+`font-family: "league_gothic", sans-serif;`<br/>
+`font-weight: normal;`<br/>
+`text-align: center;`<br/>
+`color: #000;`<br/>
+`margin-top: 0em;`<br/>
+`margin-bottom: 0em;`<br/>
+`}`
 
+For some e-book projects entire font families can be declared and used. For example, I have used [IBM Plex](https://www.github.com/IBM/plex) for a study guide project I have been working on. I chose IBM Plex Sans, Serif and Mono for different parts of the guide with the Regular, Bold, Italic and Bold Italic weights. This is the CSS declaration I used:
 
+`@font-face`<br/>
+`{`<br/>
+`font-family: "IBM-Plex-Sans";`<br/>
+`font-style: normal;`<br/>
+`font-weight: normal; src: url("../fonts/IBMPlexSans-Text.otf");`<br/>
+`}`<br/>
 
+`@font-face`<br/>
+`{`<br/>
+`font-family: "IBM-Plex-Sans";`<br/>
+`font-style: italic;`<br/>
+`font-weight: normal;`<br/>
+`src: url("../fonts/IBMPlexSans-TextItalic.otf");`<br/>
+`}`<br/>
 
+`@font-face`<br/>
+`{`<br/>
+`font-family: "IBM-Plex-Sans";`<br/>
+`font-style: normal;`<br/>
+`font-weight: bold;`<br/>
+`src: url("../fonts/IBMPlexSans-Bold.otf");<br/>
+`}`<br/>
+
+`@font-face`<br/>
+`{`<br/>
+  `font-family: "IBM-Plex-Sans";`<br/>
+  `font-style: italic;`<br/>
+  `font-weight: bold;`<br/>
+  `src: url("../fonts/IBMPlexSans-BoldItalic.otf");`<br/>
+`}`<br/>
+
+`@font-face`<br/>
+`{`<br/>
+  `font-family: "IBM-Plex-Serif";`<br/>
+  `font-style: normal;`<br/>
+  `font-weight: normal;`<br/>
+  `src: url("../fonts/IBMPlexSerif-Text.otf");`<br/>
+`}`<br/>
+
+`@font-face`<br/>
+`{`<br/>
+  `font-family: "IBM-Plex-Serif";`<br/>
+  `font-style: italic;`<br/>
+  `font-weight: normal;`<br/>
+  `src: url("../fonts/IBMPlexSerif-TextItalic.otf");`<br/>
+`}`<br/>
+
+`@font-face`<br/>
+`{`<br/>
+  `font-family: "IBM-Plex-Serif";`<br/>
+  `font-style: normal;`<br/>
+  `font-weight: bold;`<br/>
+  `src: url("../fonts/IBMPlexSerif-Bold.otf");`<br/>
+`}`<br/>
+
+`@font-face`<br/>
+`{`<br/>
+  `font-family: "IBM-Plex-Serif";`<br/>
+  `font-style: italic;`<br/>
+  `font-weight: bold;`<br/>
+  `src: url("../fonts/IBMPlexSerif-BoldItalic.otf");`<br/>
+`}`<br/>
+
+`@font-face`<br/>
+`{`<br/>
+  `font-family: "IBM-Plex-Mono";`<br/>
+  `font-style: normal;`<br/>
+  `font-weight: normal;`<br/>
+  `src: url("../fonts/IBMPlexMono-Text.otf");`<br/>
+`}`<br/>
+
+`@font-face`<br/>
+`{`<br/>
+  `font-family: "IBM-Plex-Mono";`<br/>
+  `font-style: italic;`<br/>
+  `font-weight: normal;`<br/>
+  `src: url("../fonts/IBMPlexMono-TextItalic.otf");`<br/>
+`}`<br/>
+
+`@font-face`<br/>
+`{`<br/>
+  `font-family: "IBM-Plex-Mono";`<br/>
+  `font-style: normal;`<br/>
+  `font-weight: bold;`<br/>
+  `src: url("../fonts/IBMPlexMono-Bold.otf");`<br/>
+`}`<br/>
+
+`@font-face`<br/>
+`{`<br/>
+  `font-family: "IBM-Plex-Mono";`<br/>
+  `font-style: italic;`<br/>
+  `font-weight: bold;`<br/>
+  `src: url("../fonts/IBMPlexMono-BoldItalic.otf");`<br/>
+`}`<br/>
