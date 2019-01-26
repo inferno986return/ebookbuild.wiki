@@ -1,5 +1,3 @@
-# How to use Git
-
 Git is a version control system and a popular way of managing software development by ensuring code is backed up and easily retrievable. The Git project itself was designed by none other than Linus Torvalds himself who needed a way to manage development of the Linux kernel.
 
 Use of Git is pretty much mandatory for anyone using GitHub and other source code hosting sites such as GitLab and BitBucket. So for these reasons, I recommend using Git for e-book development (and software development in general).
