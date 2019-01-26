@@ -6,7 +6,7 @@ For most e-books, there are 3 types of font that can be used:
 
 * [Serif](https://en.wikipedia.org/wiki/Serif) – Serif fonts have small lines attached to the end of each letter and number. These fonts are usually used for body-text, headings and titles as they are considered easier to read. 
 * [Sans-serif](https://en.wikipedia.org/wiki/Sans-serif) – Sans-serif fonts have no serifs. These are usually used for headings and titles, though in more technical books such as textbooks they may also be used for body text.
-* [Monospaced](https://en.wikipedia.org/wiki/Monospaced_font) – Monospaced fonts have equal spacing between most of the letters and symbols. These fonts are usually used in technical contexts such as computer programming.
+* [Monospaced](https://en.wikipedia.org/wiki/Monospaced_font) – Monospaced fonts have equal spacing between most of the letters and symbols. These fonts are usually used in technical contexts such as computer programming where each letter, character and symbol needs to be easily distinguished.
 
 ## Custom Fonts
 Both ePub (2.0.1 and 3.1) and Kindle support font embedding using .ttf or .otf font files. There are three considerations to keep in mind when using your own choice of font.
