@@ -6,7 +6,7 @@ For most e-books, there are 3 types of font that can be used with the [`font-fam
 
 * [`serif`](https://en.wikipedia.org/wiki/Serif) – Serif fonts have small lines attached to the end of each letter and number. These fonts are usually used for body-text, headings and titles as they are considered easier to read. 
 * [`sans-serif`](https://en.wikipedia.org/wiki/Sans-serif) – Sans-serif fonts have no serifs. These are usually used for headings and titles, though in more technical books such as textbooks they may also be used for body text.
-* [`monospaced`](https://en.wikipedia.org/wiki/Monospaced_font) – Monospaced fonts have equal spacing between most of the letters and symbols. These fonts are usually used in technical contexts such as computer programming where each letter, character and symbol needs to be easily distinguished.
+* [`monospace`](https://en.wikipedia.org/wiki/Monospaced_font) – Monospace fonts have equal spacing between most of the letters and symbols. These fonts are usually used in technical contexts such as computer programming where each letter, character and symbol needs to be easily distinguished.
 
 The `font-family` declaration also includes `cursive`, `fantasy` and `system-ui` options, though support for these in e-book readers cannot be guaranteed.
 
