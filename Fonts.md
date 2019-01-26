@@ -1,4 +1,4 @@
-Typography is a key component of most e-books, unless you plan on creating an e-book that only uses images. For most e-book readers (both software and dedicated) the developers have handpicked a set of fonts they deem desirable for readers. In the case of Amazon and Google, both Bookerly and Literata respectively were chosen to be highly readable and highly recognisable from a branding perspective.
+Typography is a key component of most e-books, unless you plan on creating an e-book that only uses images. For most e-book readers (both software and dedicated) the developers have handpicked a set of fonts they deem desirable for readers. In the case of Amazon and Google, both Bookerly and [Literata](https://www.github.com/googlefonts/Literata) respectively were chosen to be highly readable and highly recognisable from a branding perspective.
 
 ## Custom Fonts
 Both ePub (2.0.1 and 3.1) and Kindle support font embedding using .ttf or .otf font files. There are three considerations to keep in mind when using your own choice of font.
