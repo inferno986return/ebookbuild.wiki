@@ -1,12 +1,26 @@
 Typography is a key component of most e-books, unless you plan on creating an e-book that only uses images. For most e-book readers (both software and dedicated) the developers have handpicked a set of fonts they deem desirable for readers. In the case of Amazon and Google, both Bookerly and [Literata](https://www.github.com/googlefonts/Literata) respectively were chosen to be highly readable and highly recognisable from a branding perspective.
 
-## Types of fonts
+## Standard fonts
 
-For most e-books, there are 3 types of font that can be used:
+For most e-books, there are 3 types of font that can be used with the `font-family` declaration within the CSS.
 
-* [Serif](https://en.wikipedia.org/wiki/Serif) – Serif fonts have small lines attached to the end of each letter and number. These fonts are usually used for body-text, headings and titles as they are considered easier to read. 
-* [Sans-serif](https://en.wikipedia.org/wiki/Sans-serif) – Sans-serif fonts have no serifs. These are usually used for headings and titles, though in more technical books such as textbooks they may also be used for body text.
-* [Monospaced](https://en.wikipedia.org/wiki/Monospaced_font) – Monospaced fonts have equal spacing between most of the letters and symbols. These fonts are usually used in technical contexts such as computer programming where each letter, character and symbol needs to be easily distinguished.
+* [`serif`](https://en.wikipedia.org/wiki/Serif) – Serif fonts have small lines attached to the end of each letter and number. These fonts are usually used for body-text, headings and titles as they are considered easier to read. 
+* [`sans-serif`](https://en.wikipedia.org/wiki/Sans-serif) – Sans-serif fonts have no serifs. These are usually used for headings and titles, though in more technical books such as textbooks they may also be used for body text.
+* [`monospaced`](https://en.wikipedia.org/wiki/Monospaced_font) – Monospaced fonts have equal spacing between most of the letters and symbols. These fonts are usually used in technical contexts such as computer programming where each letter, character and symbol needs to be easily distinguished.
+
+The `font-family` declaration also includes `cursive`, `fantasy` and `system-ui` options, though support for these in e-book readers cannot be guaranteed.
+
+For the paragraph tags `<p></p>`, I have added a `font-family` declaration in most of my e-books so that serif typefaces are forced by default.
+
+`p`<br/>
+`{`<br/>
+	`font-size: 1em;`<br/>
+	`font-family: serif;`<br/>
+	`margin: 0px 0em 0em 0em;`<br/>
+	`text-align: justify;`<br/>
+	`text-indent: 1em;`<br/>
+	`hyphens: none;`<br/>
+`}`<br/>
 
 ## Custom Fonts
 Both ePub (2.0.1 and 3.1) and Kindle support font embedding using .ttf or .otf font files. There are three considerations to keep in mind when using your own choice of font.
