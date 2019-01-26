@@ -10,7 +10,7 @@ For most e-books, there are 3 types of font that can be used with the [`font-fam
 
 The `font-family` declaration also includes `cursive`, `fantasy` and `system-ui` options, though support for these in e-book readers cannot be guaranteed.
 
-For the paragraph tags `<p></p>`, I have added a `font-family` declaration in most of my e-books so that serif typefaces are forced by default.
+For the paragraph tags `<p></p>`, I have added a `font-family` declaration in the `zstylesheet.css` of most of my e-books so that serif typefaces are forced by default.
 
 `p`<br/>
 `{`<br/>
